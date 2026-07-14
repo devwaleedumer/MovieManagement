@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/aspire/">
+    <Project Path="D:/clean-architecture/aspire/MovieManagement.AppHost/MovieManagement.AppHost.csproj" />
+    <Project Path="D:/clean-architecture/aspire/MovieManagement.ServiceDefaults/MovieManagement.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="D:/clean-architecture/src/MovieManagement.Api/MovieManagement.Api.csproj" />
+    <Project Path="D:/clean-architecture/src/MovieManagement.Application/MovieManagement.Application.csproj" />
+    <Project Path="D:/clean-architecture/src/MovieManagement.Domain/MovieManagement.Domain.csproj" />
+    <Project Path="D:/clean-architecture/src/MovieManagement.Infrastructure/MovieManagement.Ifrastrstructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MovieManagement.Domain.Tests/MovieManagement.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
